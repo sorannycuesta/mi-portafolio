@@ -57,7 +57,7 @@ if ("IntersectionObserver" in window) {
   bloques.forEach((bloque) => bloque.classList.add("visible"));
 }
 
-/* Maqueta interactiva de reservas (página de CanchaYa) */
+/* Maqueta interactiva de reservas (para una página de demo de Parche Gol) */
 const demo = document.querySelector("#demo-reservas");
 
 if (demo) {
@@ -149,4 +149,75 @@ if (demo) {
   });
 
   pintar();
+}
+
+/* Botón "volver arriba": aparece después de bajar un poco */
+const botonSubir = document.querySelector("#subir");
+if (botonSubir) {
+  const alternarSubir = () => {
+    botonSubir.classList.toggle("subir--visible", window.scrollY > 600);
+  };
+  window.addEventListener("scroll", alternarSubir, { passive: true });
+  alternarSubir();
+  botonSubir.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
+/* Idioma ES / EN: el texto en español vive en el HTML y el inglés en data-en */
+const botonIdioma = document.querySelector("#cambiar-idioma");
+const traducibles = document.querySelectorAll("[data-en]");
+const imagenesTraducibles = document.querySelectorAll("[data-en-alt]");
+const etiquetasTraducibles = document.querySelectorAll("[data-en-label]");
+
+traducibles.forEach((el) => {
+  el.dataset.es = el.innerHTML;
+});
+imagenesTraducibles.forEach((el) => {
+  el.dataset.esAlt = el.getAttribute("alt");
+});
+etiquetasTraducibles.forEach((el) => {
+  el.dataset.esLabel = el.getAttribute("aria-label");
+});
+
+const tituloPagina = {
+  es: document.title,
+  en: "Soranny | Full Stack Java Developer",
+};
+
+function aplicarIdioma(idioma) {
+  const ingles = idioma === "en";
+  document.documentElement.lang = ingles ? "en" : "es";
+  document.title = tituloPagina[ingles ? "en" : "es"];
+  traducibles.forEach((el) => {
+    el.innerHTML = ingles ? el.dataset.en : el.dataset.es;
+  });
+  imagenesTraducibles.forEach((el) => {
+    el.setAttribute("alt", ingles ? el.dataset.enAlt : el.dataset.esAlt);
+  });
+  etiquetasTraducibles.forEach((el) => {
+    el.setAttribute("aria-label", ingles ? el.dataset.enLabel : el.dataset.esLabel);
+  });
+  document.querySelectorAll("[data-lang]").forEach((op) => {
+    op.classList.toggle("idioma__op--activa", op.dataset.lang === idioma);
+  });
+  try {
+    localStorage.setItem("idioma", idioma);
+  } catch (error) {
+    /* sin almacenamiento: el idioma solo dura mientras la página está abierta */
+  }
+}
+
+if (botonIdioma) {
+  botonIdioma.addEventListener("click", () => {
+    aplicarIdioma(document.documentElement.lang === "en" ? "es" : "en");
+  });
+
+  let guardado = null;
+  try {
+    guardado = localStorage.getItem("idioma");
+  } catch (error) {
+    guardado = null;
+  }
+  if (guardado === "en") aplicarIdioma("en");
 }

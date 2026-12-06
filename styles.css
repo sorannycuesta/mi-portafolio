@@ -5,7 +5,7 @@
   --papel: #f1e7d0;
   --papel-claro: #faf4e4;
   --tinta: #1c2135;
-  --tinta-suave: #586075;
+  --tinta-suave: #4b5268;
   --coral: #e4533a;
   --coral-texto: #c43d26;
   --sol: #f5c242;
@@ -36,7 +36,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 24px;
+  scroll-padding-top: 90px;
 }
 
 body {
@@ -183,10 +183,26 @@ img {
    Encabezado
    ========================================================== */
 .encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 18px 0;
+  padding: 10px 0;
+  background: var(--papel);
+  /* El fondo y la línea se extienden hasta los bordes de la pantalla */
+  box-shadow: 0 0 0 100vmax var(--papel);
+  clip-path: inset(0 -100vmax);
+}
+
+.encabezado::after {
+  content: "";
+  position: absolute;
+  right: -100vmax;
+  bottom: 0;
+  left: -100vmax;
+  border-bottom: 2px dashed var(--tinta);
 }
 
 .logo {
@@ -194,9 +210,7 @@ img {
   place-items: center;
   width: 52px;
   height: 52px;
-  padding: 4px;
-  background: var(--tinta);
-  border-radius: 50%;
+  background: none;
   transition: transform var(--transicion);
 }
 
@@ -223,6 +237,7 @@ img {
 
 .menu a[aria-current="true"] {
   background: var(--sol);
+  font-weight: 700;
 }
 
 /* ==========================================================
@@ -342,7 +357,13 @@ img {
   font-weight: 900;
 }
 
+.retrato.con-foto span {
+  display: none;
+}
+
 .retrato__img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -375,18 +396,18 @@ img {
 
 .nota {
   position: absolute;
-  bottom: -2%;
-  right: -2%;
-  width: 46%;
+  bottom: 0;
+  right: 0;
+  width: 48%;
   padding: 18px 14px 12px;
   background: var(--sol-claro);
   border: 1.5px solid var(--tinta);
   box-shadow: 3px 4px 0 rgba(28, 33, 53, 0.25);
   font-family: var(--fuente-mano);
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.15;
-  transform: rotate(3deg);
+  transform: rotate(2deg);
 }
 
 .nota::before {
@@ -1204,4 +1225,254 @@ img {
   .menu a {
     padding: 8px 12px;
   }
+}
+
+
+/* Ajustes según feedback */
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta .etiqueta {
+  align-self: flex-start;
+  margin-bottom: 10px;
+}
+
+.tarjeta__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.tarjeta__acciones .enlace {
+  margin: 0;
+}
+
+.boton--chico {
+  padding: 6px 16px;
+  font-size: 0.85rem;
+}
+
+.resalte {
+  padding: 0 3px;
+  background: linear-gradient(transparent 55%, var(--sol-claro) 55% 92%, transparent 92%);
+  font-weight: 700;
+}
+
+.sobre-mi__lead {
+  font-family: var(--fuente-titulos);
+  font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.firma {
+  margin: 28px 0 0;
+  font-family: var(--fuente-mano);
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(-2deg);
+}
+
+.firma svg {
+  display: block;
+  margin: 4px auto 0;
+}
+
+.pie__taza {
+  margin-left: 4px;
+  vertical-align: -8px;
+}
+
+/* ===== Reestructuración ===== */
+
+/* Vista de proyecto: marco de navegador con captura (o portada de color si aún no hay captura) */
+.vista {
+  margin-bottom: 14px;
+  overflow: hidden;
+  background: var(--papel-claro);
+  border: var(--trazo);
+  border-radius: 10px;
+}
+
+.destacado .vista {
+  margin-bottom: 0;
+}
+
+.vista__barra {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: var(--papel);
+  border-bottom: var(--trazo);
+  color: var(--tinta-suave);
+  font-size: 0.72rem;
+}
+
+.vista__barra i {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--tinta);
+  border-radius: 50%;
+  background: var(--coral);
+}
+
+.vista__barra i:nth-child(2) {
+  background: var(--sol);
+}
+
+.vista__barra i:nth-child(3) {
+  background: var(--selva);
+}
+
+.vista__barra span {
+  min-width: 0;
+  margin-left: 8px;
+  padding: 0 10px;
+  overflow: hidden;
+  background: var(--papel-claro);
+  border: 1px solid var(--tinta);
+  border-radius: 999px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vista__pantalla,
+.destacado .vista__pantalla {
+  min-height: 0;
+  aspect-ratio: 16 / 10;
+  border: 0;
+  border-radius: 0;
+}
+
+.vista--grande .vista__pantalla,
+.destacado .vista--grande .vista__pantalla {
+  aspect-ratio: 16 / 11;
+}
+
+.vista__pantalla img {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.vista.con-captura .portada__nombre {
+  display: none;
+}
+
+/* Caso de Parche Gol */
+.caso {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 2px dashed var(--tinta);
+}
+
+.caso__titulo {
+  margin: 0 0 12px;
+  color: var(--coral-texto);
+  font-family: var(--fuente-mano);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.caso__item {
+  padding: 14px 16px;
+  background: var(--papel);
+  border: 1.5px solid var(--tinta);
+  border-radius: 10px;
+}
+
+.caso__item h4 {
+  margin: 0 0 4px;
+  font-family: var(--fuente-titulos);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.caso__item p {
+  margin: 0;
+  color: var(--tinta-suave);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+/* Selector de idioma */
+.idioma {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 2px;
+  padding: 3px 6px;
+  background: var(--papel-claro);
+  border: var(--trazo);
+  border-radius: 999px;
+  color: var(--tinta);
+  font-family: var(--fuente-texto);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .idioma {
+    align-self: center;
+  }
+}
+
+.idioma__op {
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+
+.idioma__op--activa {
+  background: var(--sol);
+  font-weight: 700;
+}
+
+.idioma__sep {
+  color: var(--tinta-suave);
+}
+
+/* Botón volver arriba */
+.subir {
+  position: fixed;
+  right: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 1020;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: var(--sol);
+  border: var(--trazo);
+  border-radius: 50%;
+  box-shadow: 3px 3px 0 var(--tinta);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity var(--transicion), transform var(--transicion);
+}
+
+.subir--visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+.subir:hover {
+  transform: translateY(-3px) rotate(-6deg);
 }

@@ -1476,3 +1476,302 @@ img {
 .subir:hover {
   transform: translateY(-3px) rotate(-6deg);
 }
+
+/* ===== Plan SC.dev 2.0 ===== */
+
+/* Enlace para saltar al contenido */
+.saltar {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2000;
+  padding: 8px 16px;
+  background: var(--sol);
+  border: var(--trazo);
+  border-radius: 8px;
+  font-weight: 700;
+  transform: translateY(-200%);
+}
+
+.saltar:focus {
+  transform: none;
+}
+
+/* Estado profesional + disponibilidad */
+.estados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.estados .estado {
+  margin: 0;
+}
+
+.disponible {
+  background: var(--sol-claro);
+}
+
+.disponible .estado__punto {
+  animation: latido 2s ease-in-out infinite;
+}
+
+@keyframes latido {
+  50% {
+    box-shadow: 0 0 0 5px rgba(46, 125, 91, 0.25);
+  }
+}
+
+.hero__tecnologias {
+  margin-top: 14px;
+}
+
+/* Detalles de cada proyecto */
+.detalle {
+  margin: 2px 0 0;
+}
+
+.detalle summary {
+  display: inline-block;
+  padding: 2px 0;
+  color: var(--coral-texto);
+  font-family: var(--fuente-mano);
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.detalle summary:hover {
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-underline-offset: 4px;
+}
+
+.detalle__titulo {
+  margin: 10px 0 2px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.detalle p,
+.detalle li {
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.detalle ul {
+  margin: 0;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+/* Caso técnico de Parche Gol */
+.caso__letra {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-right: 10px;
+  background: var(--sol);
+  border: 1.5px solid var(--tinta);
+  border-radius: 50%;
+  font-size: 0.9rem;
+  font-weight: 800;
+  vertical-align: 2px;
+}
+
+.lista-tecnica {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-tecnica li {
+  padding: 8px 0;
+  border-bottom: 1.5px dashed rgba(28, 33, 53, 0.3);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.lista-tecnica li:last-child {
+  border-bottom: 0;
+}
+
+.diagrama {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.dg-caja {
+  fill: var(--papel-claro);
+  stroke: var(--tinta);
+  stroke-width: 2;
+}
+
+.dg-caja--cielo {
+  fill: var(--cielo);
+}
+
+.dg-caja--sol {
+  fill: var(--sol-claro);
+}
+
+.dg-caja--selva {
+  fill: var(--selva);
+}
+
+.dg-grupo {
+  fill: none;
+  stroke: var(--tinta);
+  stroke-dasharray: 6 6;
+  stroke-width: 1.8;
+}
+
+.dg-flecha {
+  fill: none;
+  stroke: var(--tinta);
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.dg-punta {
+  fill: none;
+  stroke: var(--tinta);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.dg-texto {
+  fill: var(--tinta);
+  font-family: var(--fuente-texto);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.dg-texto--claro {
+  fill: #fff;
+}
+
+.dg-etiqueta {
+  fill: var(--tinta);
+  font-family: var(--fuente-mano);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.dg-nota {
+  fill: var(--tinta-suave);
+  font-family: var(--fuente-texto);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.evidencias {
+  margin-top: 32px;
+}
+
+.evidencias__titulo {
+  margin: 0 0 16px;
+  font-size: 1.3rem;
+}
+
+.evidencia {
+  margin: 0;
+}
+
+.evidencia img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--papel-claro);
+  border: var(--trazo);
+  border-radius: 10px;
+}
+
+.evidencia figcaption {
+  margin-top: 8px;
+  color: var(--tinta-suave);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+/* Lo que sé construir */
+.evidencia-skill {
+  padding: 16px 18px;
+  background: var(--papel-claro);
+  border: var(--trazo);
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 var(--tinta);
+  transition: transform var(--transicion), box-shadow var(--transicion);
+}
+
+.evidencia-skill:hover {
+  box-shadow: 6px 6px 0 var(--tinta);
+  transform: translate(-2px, -2px);
+}
+
+.evidencia-skill h3 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.evidencia-skill p {
+  margin: 0;
+  color: var(--tinta-suave);
+  font-size: 0.95rem;
+}
+
+.evidencia-skill a {
+  color: var(--tinta);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--coral);
+  text-underline-offset: 3px;
+}
+
+/* Sobre mí con jerarquía */
+.puntos {
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.puntos li {
+  margin-bottom: 12px;
+  padding-left: 16px;
+  border-left: 4px solid var(--sol);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.estado-proyecto {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  padding: 3px 12px 3px 10px;
+  background: var(--sol-claro);
+  border: 1.5px solid var(--tinta);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+/* Caso técnico plegado: solo se ve al abrirlo */
+.js #caso:not(.abierto) {
+  display: none;
+}
+
+.caso-cerrar {
+  float: right;
+}
+
+html:not(.js) [data-cerrar-caso] {
+  display: none;
+}

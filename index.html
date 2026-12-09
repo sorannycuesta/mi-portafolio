@@ -21,6 +21,7 @@
 </head>
 
 <body>
+    <a class="saltar" href="#inicio" data-en="Skip to content">Saltar al contenido</a>
     <main class="container contenedor">
         <header class="navbar navbar-expand-md encabezado">
             <a class="logo navbar-brand m-0" href="#inicio"><img src="img/logo.svg" alt="SC.dev, inicio" width="44" height="44"></a>
@@ -50,7 +51,16 @@
                     <h1 data-en="<span class='subrayado'>Clear</span> web apps, designed for the people who use them.">Aplicaciones web <span class="subrayado">claras</span>, pensadas para quien las usa.</h1>
                     <p class="bajada" data-en="I build with Java and Spring Boot and design with the person on the other side of the screen in mind. I come from customer service, so I know what a real problem looks like.">Desarrollo con Java y Spring Boot y diseño pensando en la persona al otro lado de
                         la pantalla. Vengo de atender clientes, así que sé cómo se ve un problema real.</p>
-                    <p class="estado"><span class="estado__punto" aria-hidden="true"></span><span data-en="Full Stack Java developer in training">Desarrolladora Full Stack Java en formación</span></p>
+                    <div class="estados">
+                        <p class="estado"><span class="estado__punto" aria-hidden="true"></span><span data-en="Full Stack Java developer in training">Desarrolladora Full Stack Java en formación</span></p>
+                        <p class="estado disponible"><span class="estado__punto" aria-hidden="true"></span><span data-en="Open to junior developer opportunities">Abierta a oportunidades como desarrolladora junior</span></p>
+                    </div>
+                    <ul class="habilidades habilidades--chicas hero__tecnologias" aria-label="Tecnologías principales" data-en-label="Main technologies">
+                        <li>Java</li>
+                        <li>Spring Boot</li>
+                        <li>JavaScript</li>
+                        <li data-en="Databases">Bases de datos</li>
+                    </ul>
                     <div class="acciones">
                         <a class="boton boton--primario" href="#proyectos" data-en="View projects">Ver proyectos</a>
                         <a class="boton" href="cv/Hoja-de-vida-Soranny-Cuesta-Murillo.pdf" download data-en="Download CV">Descargar CV</a>
@@ -72,9 +82,9 @@
             </div>
 
             <ul class="contadores row g-3 list-unstyled">
-                <li class="col-12 col-md-4"><div class="contador h-100"><strong>Scrum</strong><span data-en="how I organize team work">cómo organizo el trabajo en equipo</span></div></li>
-                <li class="col-12 col-md-4"><div class="contador h-100"><strong>APIs</strong><span data-en="I consume real data with JavaScript">consumo datos reales con JavaScript</span></div></li>
-                <li class="col-12 col-md-4"><div class="contador h-100"><strong>Java</strong><span data-en="and Spring Boot on the backend">y Spring Boot en el backend</span></div></li>
+                <li class="col-12 col-md-4"><div class="contador h-100"><strong>Java</strong><span data-en="Spring Boot and REST APIs on the backend">Spring Boot y APIs REST en el backend</span></div></li>
+                <li class="col-12 col-md-4"><div class="contador h-100"><strong>JavaScript</strong><span data-en="interfaces and real data from APIs">interfaces y datos reales desde APIs</span></div></li>
+                <li class="col-12 col-md-4"><div class="contador h-100"><strong data-en="Databases">Bases de datos</strong><span data-en="MySQL, PostgreSQL and MongoDB">MySQL, PostgreSQL y MongoDB</span></div></li>
             </ul>
         </section>
 
@@ -115,30 +125,7 @@
                         <div class="acciones">
                             <a class="boton boton--primario" href="https://sorannycuesta.github.io/ParcheGol/" target="_blank" rel="noopener" data-en="View project">Ver proyecto</a>
                             <a class="boton" href="https://github.com/sorannycuesta/ParcheGol" target="_blank" rel="noopener" data-en="View code">Ver código</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="caso">
-                    <p class="caso__titulo" data-en="The case in 3 lines">El caso en 3 líneas</p>
-                    <div class="row g-3">
-                        <div class="col-md-4">
-                            <div class="caso__item h-100">
-                                <h4 data-en="The problem">El problema</h4>
-                                <p data-en="Booking a neighborhood field usually depends on scattered calls and chats, and schedules can overlap.">Reservar una cancha de barrio suele depender de llamadas y chats sueltos, y los horarios se pueden cruzar.</p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="caso__item h-100">
-                                <h4 data-en="My part">Mi aporte</h4>
-                                <p data-en="Backend, frontend, documentation and team leadership.">Backend, frontend, documentación y liderazgo del equipo.</p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="caso__item h-100">
-                                <h4 data-en="What I learned">Lo que aprendí</h4>
-                                <p data-en="Working with Scrum, splitting the work as a team and connecting backend with frontend.">Trabajar con Scrum, repartir el trabajo en equipo y conectar el backend con el frontend.</p>
-                            </div>
+                            <a class="enlace" href="#caso" aria-controls="caso" aria-expanded="false" data-en="How it’s built ↓">Cómo está hecho ↓</a>
                         </div>
                     </div>
                 </div>
@@ -159,6 +146,17 @@
                     <h3>Colombia en un plato</h3>
                     <span class="etiqueta">Bootstrap · JavaScript</span>
                     <p data-en="Interactive e-commerce landing page that celebrates Colombian food: explore traditional dishes from each region, learn their ingredients and order quickly.">Landing page interactiva de comercio electrónico en homenaje a la gastronomía colombiana: explora platos típicos de cada región, conoce sus ingredientes y haz pedidos de forma rápida.</p>
+                    <details class="detalle">
+                        <summary data-en="More details">Más detalles</summary>
+                        <p class="detalle__titulo" data-en="What it shows">Qué demuestra</p>
+                        <p data-en="Interactivity, design and a shopping experience built to be fast.">Interactividad, diseño y una experiencia de compra pensada para ser rápida.</p>
+                        <p class="detalle__titulo" data-en="Main features">Funcionalidades</p>
+                        <ul>
+                            <li data-en="Explore traditional dishes by region">Explorar platos típicos por región</li>
+                            <li data-en="See each dish’s ingredients">Ver los ingredientes de cada plato</li>
+                            <li data-en="Order quickly and intuitively">Hacer pedidos de forma rápida e intuitiva</li>
+                        </ul>
+                    </details>
                     <div class="tarjeta__acciones">
                         <a class="boton boton--chico boton--primario" href="https://sorannycuesta.github.io/colombia-en-un-plato/" target="_blank" rel="noopener" data-en="View demo">Ver demo</a>
                         <a class="enlace" href="https://github.com/sorannycuesta/colombia-en-un-plato" target="_blank" rel="noopener" data-en="View code">Ver código</a>
@@ -178,6 +176,17 @@
                     <h3>Energía verde</h3>
                     <span class="etiqueta">SPA · Análisis de datos</span>
                     <p data-en="Single-page app (SPA) to visualize, filter and analyze historical data on renewable energy production and consumption worldwide.">Aplicación web de una sola página (SPA) para visualizar, filtrar y analizar datos históricos de producción y consumo de energías renovables a nivel mundial.</p>
+                    <details class="detalle">
+                        <summary data-en="More details">Más detalles</summary>
+                        <p class="detalle__titulo" data-en="What it shows">Qué demuestra</p>
+                        <p data-en="Data handling: CSV files, filters and visualizations.">Manejo de datos: archivos CSV, filtros y visualizaciones.</p>
+                        <p class="detalle__titulo" data-en="Main features">Funcionalidades</p>
+                        <ul>
+                            <li data-en="Visualize historical production and consumption data">Visualizar datos históricos de producción y consumo</li>
+                            <li data-en="Filter to compare and analyze">Filtrar para comparar y analizar</li>
+                            <li data-en="See the information in visualizations">Ver la información en visualizaciones</li>
+                        </ul>
+                    </details>
                     <div class="tarjeta__acciones">
                         <a class="boton boton--chico boton--primario" href="https://solarsistem.vercel.app/" target="_blank" rel="noopener" data-en="View demo">Ver demo</a>
                         <a class="enlace" href="https://github.com/sorannycuesta/EnergiAverde" target="_blank" rel="noopener" data-en="View code">Ver código</a>
@@ -197,6 +206,19 @@
                     <h3>Barbería Estilo Urbano</h3>
                     <span class="etiqueta">HTML · CSS · JS</span>
                     <p data-en="Website that presents a barbershop, showcases its services and informs clients about personal care and men’s haircut trends. My part: the design and the CSS.">Sitio web para presentar una barbería, dar a conocer sus servicios e informar a los clientes sobre cuidado personal y tendencias en cortes masculinos. Mi aporte: el diseño y el CSS.</p>
+                    <details class="detalle">
+                        <summary data-en="More details">Más detalles</summary>
+                        <p class="detalle__titulo" data-en="What it shows">Qué demuestra</p>
+                        <p data-en="Responsive design and interface building.">Diseño responsive y construcción de interfaces.</p>
+                        <p class="detalle__titulo" data-en="Main features">Funcionalidades</p>
+                        <ul>
+                            <li data-en="Present the barbershop and its services">Presentar la barbería y sus servicios</li>
+                            <li data-en="Personal care information and haircut trends">Información sobre cuidado personal y tendencias de corte</li>
+                            <li data-en="Adapt to phone, tablet and desktop">Adaptarse a celular, tableta y computador</li>
+                        </ul>
+                        <p class="detalle__titulo" data-en="My part">Mi aporte</p>
+                        <p data-en="All the design and the CSS (team project).">Todo el diseño y el CSS (proyecto en equipo).</p>
+                    </details>
                     <div class="tarjeta__acciones">
                         <a class="boton boton--chico boton--primario" href="https://barberia-psi-green.vercel.app/" target="_blank" rel="noopener" data-en="View demo">Ver demo</a>
                         <a class="enlace" href="https://github.com/sorannycuesta/EstiloUrbano" target="_blank" rel="noopener" data-en="View code">Ver código</a>
@@ -216,6 +238,17 @@
                     <h3>Explora Colombia</h3>
                     <span class="etiqueta">JavaScript · API</span>
                     <p data-en="App that uses the Colombia API to explore the country’s regions, departments and municipalities in a visual, interactive way.">Aplicación que usa la API Colombia para explorar de forma visual e interactiva las regiones del país, con sus departamentos y municipios.</p>
+                    <details class="detalle">
+                        <summary data-en="More details">Más detalles</summary>
+                        <p class="detalle__titulo" data-en="What it shows">Qué demuestra</p>
+                        <p data-en="Consuming APIs and dynamically presenting information.">Consumo de APIs y presentación dinámica de la información.</p>
+                        <p class="detalle__titulo" data-en="Main features">Funcionalidades</p>
+                        <ul>
+                            <li data-en="Explore Colombia’s regions">Explorar las regiones de Colombia</li>
+                            <li data-en="See each region’s departments">Ver los departamentos de cada región</li>
+                            <li data-en="Look up their municipalities">Consultar sus municipios</li>
+                        </ul>
+                    </details>
                     <div class="tarjeta__acciones">
                         <a class="boton boton--chico boton--primario" href="https://explora-colombia.vercel.app/" target="_blank" rel="noopener" data-en="View demo">Ver demo</a>
                         <a class="enlace" href="https://github.com/sorannycuesta/Explora-Colombia" target="_blank" rel="noopener" data-en="View code">Ver código</a>
@@ -235,6 +268,17 @@
                     <h3>Mini Rick Morty Dex</h3>
                     <span class="etiqueta">JavaScript · API</span>
                     <p data-en="App connected to the Rick and Morty API: search characters by name, see their species, gender, origin and status, and browse through them.">Aplicación conectada a la API de Rick and Morty: busca personajes por nombre, mira su especie, género, origen y estado, y navega entre ellos.</p>
+                    <details class="detalle">
+                        <summary data-en="More details">Más detalles</summary>
+                        <p class="detalle__titulo" data-en="What it shows">Qué demuestra</p>
+                        <p data-en="External API queries, search and character display.">Consultas a APIs externas, búsqueda y visualización de personajes.</p>
+                        <p class="detalle__titulo" data-en="Main features">Funcionalidades</p>
+                        <ul>
+                            <li data-en="Search characters by name">Buscar personajes por nombre</li>
+                            <li data-en="See name, species, gender, origin and status">Ver nombre, especie, género, origen y estado</li>
+                            <li data-en="Browse through characters">Navegar entre personajes</li>
+                        </ul>
+                    </details>
                     <div class="tarjeta__acciones">
                         <a class="boton boton--chico boton--primario" href="https://mini-rick-morty-dex.vercel.app/" target="_blank" rel="noopener" data-en="View demo">Ver demo</a>
                         <a class="enlace" href="https://github.com/sorannycuesta/Mini-Rick-Morty-Dex" target="_blank" rel="noopener" data-en="View code">Ver código</a>
@@ -244,7 +288,136 @@
             </div>
         </section>
 
-        <!-- 3. MI RUTA -->
+        <!-- 3. PARCHE GOL POR DENTRO -->
+        <section class="seccion" id="caso">
+            <button class="boton boton--chico caso-cerrar" type="button" data-cerrar-caso data-en="Close ✕">Cerrar ✕</button>
+            <p class="kicker" data-en="technical case">caso técnico</p>
+            <h2 class="titulo-seccion" data-en="Parche Gol, inside">Parche Gol por dentro</h2>
+            <p class="texto-suave subtitulo" data-en="What it solves, how it’s built and what I did in it.">Qué resuelve, cómo está construido y qué hice yo en él.</p>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="papel panel revelar mb-4">
+                        <h3 class="panel__titulo"><span class="caso__letra">A</span><span data-en="System description">Descripción del sistema</span></h3>
+                        <p data-en="<strong class='resalte'>The problem.</strong> Booking a neighborhood field usually depends on scattered calls and chats, and schedules can overlap."><strong class="resalte">El problema.</strong> Reservar una cancha de barrio suele depender de llamadas y chats sueltos, y los horarios se pueden cruzar.</p>
+                        <p data-en="<strong class='resalte'>Who uses it.</strong> People who want to book a field, and the people who manage them."><strong class="resalte">Quiénes lo usan.</strong> Personas que quieren reservar una cancha y quienes las administran.</p>
+                        <p class="mb-0" data-en="<strong class='resalte'>The goal.</strong> Bring bookings together on one platform so schedules don’t clash."><strong class="resalte">El objetivo.</strong> Reunir las reservas en una sola plataforma para evitar cruces de horario.</p>
+                    </div>
+                    <div class="papel panel revelar">
+                        <h3 class="panel__titulo"><span class="caso__letra">C</span><span data-en="Technical development">Desarrollo técnico</span></h3>
+                        <ul class="lista-tecnica">
+                            <li data-en="<strong>Controllers:</strong> receive REST requests and return JSON."><strong>Controladores:</strong> reciben las peticiones REST y responden en JSON.</li>
+                            <li data-en="<strong>Services:</strong> hold the business rules."><strong>Servicios:</strong> concentran las reglas del negocio.</li>
+                            <li data-en="<strong>Repositories:</strong> access the data."><strong>Repositorios:</strong> acceden a los datos.</li>
+                            <li data-en="<strong>Entities:</strong> model the database tables."><strong>Entidades:</strong> modelan las tablas de la base de datos.</li>
+                            <li data-en="<strong>CRUD operations:</strong> create, read, update and delete records."><strong>Operaciones CRUD:</strong> crear, consultar, actualizar y eliminar registros.</li>
+                            <li data-en="<strong>Validations:</strong> prevent incomplete or invalid data."><strong>Validaciones:</strong> evitan datos incompletos o inválidos.</li>
+                            <li data-en="<strong>Database connection:</strong> MySQL."><strong>Conexión con la base de datos:</strong> MySQL.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="papel panel revelar h-100">
+                        <h3 class="panel__titulo"><span class="caso__letra">B</span><span data-en="Architecture">Arquitectura</span></h3>
+                        <svg class="diagrama" viewBox="0 0 360 430" role="img" aria-label="Diagrama de arquitectura: el frontend se comunica por API REST con el backend de Spring Boot (controladores, servicios y repositorios), que se conecta a la base de datos MySQL." data-en-label="Architecture diagram: the frontend talks over a REST API to the Spring Boot backend (controllers, services and repositories), which connects to the MySQL database.">
+                            <rect class="dg-caja dg-caja--cielo" x="50" y="8" width="260" height="46" rx="10"/>
+                            <text class="dg-texto" x="180" y="37" text-anchor="middle" data-en="Frontend · Web interface">Frontend · Interfaz web</text>
+                            <path class="dg-flecha" d="M180 54 V98"/><path class="dg-punta" d="M173 90 L180 100 L187 90"/>
+                            <text class="dg-nota" x="192" y="82" data-en="REST API (JSON)">API REST (JSON)</text>
+                            <rect class="dg-grupo" x="20" y="104" width="320" height="222" rx="14"/>
+                            <text class="dg-etiqueta" x="36" y="128" data-en="Backend · Spring Boot">Backend · Spring Boot</text>
+                            <rect class="dg-caja dg-caja--sol" x="60" y="142" width="240" height="38" rx="8"/>
+                            <text class="dg-texto" x="180" y="166" text-anchor="middle" data-en="Controllers">Controladores</text>
+                            <path class="dg-flecha" d="M180 180 V198"/><path class="dg-punta" d="M174 192 L180 200 L186 192"/>
+                            <rect class="dg-caja dg-caja--sol" x="60" y="200" width="240" height="38" rx="8"/>
+                            <text class="dg-texto" x="180" y="224" text-anchor="middle" data-en="Services">Servicios</text>
+                            <path class="dg-flecha" d="M180 238 V256"/><path class="dg-punta" d="M174 250 L180 258 L186 250"/>
+                            <rect class="dg-caja dg-caja--sol" x="60" y="258" width="240" height="38" rx="8"/>
+                            <text class="dg-texto" x="180" y="282" text-anchor="middle" data-en="Repositories · Entities">Repositorios · Entidades</text>
+                            <path class="dg-flecha" d="M180 326 V360"/><path class="dg-punta" d="M173 352 L180 362 L187 352"/>
+                            <path class="dg-caja dg-caja--selva" d="M80 372 V404 Q80 420 180 420 Q280 420 280 404 V372 Q280 358 180 358 Q80 358 80 372 Z"/>
+                            <text class="dg-texto dg-texto--claro" x="180" y="396" text-anchor="middle" data-en="MySQL database">Base de datos MySQL</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="papel panel revelar h-100">
+                        <h3 class="panel__titulo"><span class="caso__letra">E</span><span data-en="My part">Mi participación</span></h3>
+                        <ul class="puntos">
+                            <li data-en="<strong>The whole stack.</strong> I worked on the frontend (design, HTML, JavaScript), the backend (Java, Spring Boot) and the databases.">
+                                <strong>Todo el stack.</strong> Trabajé en el frontend (diseño, HTML, JavaScript), el backend (Java, Spring Boot) y las bases de datos.</li>
+                            <li data-en="<strong>Rotating roles.</strong> In our Scrum we rotate roles, including the <strong class='resalte'>Product Owner</strong>, and I moved between frontend and backend.">
+                                <strong>Roles rotativos.</strong> En nuestro Scrum rotamos los roles, incluido el <strong class="resalte">Product Owner</strong>, y yo fui rotando entre frontend y backend.</li>
+                            <li data-en="<strong>Organization.</strong> We use <strong class='resalte'>Trello</strong> to split the tasks and keep a record of the work.">
+                                <strong>Organización.</strong> Usamos <strong class="resalte">Trello</strong> para repartir las tareas y dejar constancia del trabajo.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="papel panel revelar h-100">
+                        <h3 class="panel__titulo"><span class="caso__letra">&#10003;</span><span data-en="Project status">Estado del proyecto</span></h3>
+                        <p class="estado-proyecto"><span class="estado__punto" aria-hidden="true"></span><span data-en="In development">En desarrollo</span></p>
+                        <ul class="lista-tecnica">
+                            <li data-en="<strong>Done:</strong> first version and initial tests, with the data stored in the browser (localStorage).">
+                                <strong>Hecho:</strong> primera versión y pruebas iniciales, con los datos guardados en el navegador (localStorage).</li>
+                            <li data-en="<strong>In progress:</strong> connecting the app to the database and deploying it to see how it behaves online.">
+                                <strong>En curso:</strong> conectar la aplicación a la base de datos y desplegarla para ver cómo funciona en línea.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="papel panel revelar">
+                        <h3 class="panel__titulo"><span class="caso__letra">F</span><span data-en="Technical challenges">Retos técnicos</span></h3>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="caso__item h-100">
+                                    <h4 data-en="Spring Boot controllers">Controladores en Spring Boot</h4>
+                                    <p data-en="Building the backend controllers with Spring Boot was an important technical challenge.">Construir los controladores del backend con Spring Boot fue un reto técnico importante.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="caso__item h-100">
+                                    <h4 data-en="Deployment">Despliegue</h4>
+                                    <p data-en="Deploying the project is the toughest technical challenge so far, and we’re working through it.">Desplegar el proyecto es el reto técnico más fuerte hasta ahora, y lo estamos resolviendo.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="caso__item h-100">
+                                    <h4 data-en="Git and GitHub teamwork">Git y GitHub en equipo</h4>
+                                    <p data-en="To avoid overwriting each other, nobody touches <strong>main</strong>: each person creates a separate branch, fixes problems there, and merges into main only when everything is ready. Lots of communication helps too.">Para no pisarnos, nadie toca la <strong>main</strong>: cada quien crea una rama alterna, resuelve los problemas ahí y solo la pasa a main cuando todo está listo. Y mucha comunicación.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- D. Evidencias: cada figura aparece sola cuando existe su imagen en img/parche-gol/ -->
+            <div class="evidencias" hidden>
+                <h3 class="evidencias__titulo"><span class="caso__letra">D</span><span data-en="Evidence">Evidencias</span></h3>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <figure class="col evidencia" hidden>
+                        <img src="img/parche-gol/modelo-er.png" alt="Modelo entidad-relación de Parche Gol" data-en-alt="Parche Gol entity-relationship model" loading="lazy" decoding="async"
+                            onload="this.closest('.evidencia').hidden=false;this.closest('.evidencias').hidden=false" onerror="this.closest('.evidencia').remove()">
+                        <figcaption data-en="Entity-relationship model">Modelo entidad-relación</figcaption>
+                    </figure>
+                    <figure class="col evidencia" hidden>
+                        <img src="img/parche-gol/postman-swagger.png" alt="Pruebas de los endpoints de Parche Gol en Postman o Swagger" data-en-alt="Parche Gol endpoint tests in Postman or Swagger" loading="lazy" decoding="async"
+                            onload="this.closest('.evidencia').hidden=false;this.closest('.evidencias').hidden=false" onerror="this.closest('.evidencia').remove()">
+                        <figcaption data-en="Endpoints in Postman / Swagger">Endpoints en Postman / Swagger</figcaption>
+                    </figure>
+                    <figure class="col evidencia" hidden>
+                        <img src="img/parche-gol/sistema-funcionando.png" alt="Parche Gol funcionando" data-en-alt="Parche Gol running" loading="lazy" decoding="async"
+                            onload="this.closest('.evidencia').hidden=false;this.closest('.evidencias').hidden=false" onerror="this.closest('.evidencia').remove()">
+                        <figcaption data-en="The system running">El sistema funcionando</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button class="boton" type="button" data-cerrar-caso data-en="Close technical case ↑">Cerrar caso técnico ↑</button>
+            </div>
+        </section>
+
+        <!-- 4. MI RUTA -->
         <section class="seccion" id="ruta">
             <p class="kicker" data-en="my process, in plain sight">mi proceso, a la vista</p>
             <h2 class="titulo-seccion" data-en="My path">Mi ruta</h2>
@@ -252,67 +425,131 @@
             <div class="tablero row g-4 align-items-start revelar">
                 <div class="col-md-4">
                     <div class="columna columna--hecho">
-                        <h3><span data-en="Where I started">Dónde empecé</span> <span class="columna__conteo">4</span></h3>
+                        <h3><span data-en="Where I started">Dónde empecé</span> <span class="columna__conteo">5</span></h3>
                         <ul>
-                            <li data-en="Programming logic: Pokédex in the console">Lógica de programación: Pokédex por consola</li>
-                            <li data-en="HTML and CSS: Barbería Estilo Urbano">HTML y CSS: Barbería Estilo Urbano</li>
-                            <li data-en="Bootstrap: Colombia en un plato">Bootstrap: Colombia en un plato</li>
-                            <li data-en="JavaScript and APIs: Rick Morty Dex">JavaScript y APIs: Rick Morty Dex</li>
+                            <li data-en="Programming logic">Lógica de programación</li>
+                            <li data-en="HTML and CSS">HTML y CSS</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                            <li data-en="Consuming APIs">Consumo de APIs</li>
                         </ul>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="columna columna--curso">
-                        <h3><span data-en="Where I am">Dónde estoy</span> <span class="columna__conteo">3</span></h3>
+                        <h3><span data-en="Where I am">Dónde estoy</span> <span class="columna__conteo">6</span></h3>
                         <ul>
-                            <li data-en="Java and Spring Boot at the bootcamp">Java y Spring Boot en el bootcamp</li>
-                            <li data-en="Parche Gol, as a team with Scrum">Parche Gol, en equipo con Scrum</li>
-                            <li data-en="Databases: MySQL and MongoDB">Bases de datos: MySQL y MongoDB</li>
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li data-en="REST API development">Desarrollo de APIs REST</li>
+                            <li data-en="Relational and non-relational databases">Bases de datos relacionales y no relacionales</li>
+                            <li data-en="Teamwork with Scrum">Trabajo en equipo con Scrum</li>
+                            <li data-en="Building Parche Gol">Desarrollo de Parche Gol</li>
                         </ul>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="columna columna--pendiente">
-                        <h3><span data-en="Where I’m headed">Hacia dónde voy</span> <span class="columna__conteo">4</span></h3>
+                        <h3><span data-en="Where I’m headed">Hacia dónde voy</span> <span class="columna__conteo">5</span></h3>
                         <ul>
-                            <li data-en="Testing with JUnit">Pruebas con JUnit</li>
-                            <li data-en="Deploy Parche Gol">Desplegar Parche Gol</li>
-                            <li data-en="An individual project with a full backend">Un proyecto individual con backend completo</li>
-                            <li data-en="A clear README in every repository">README claro en cada repositorio</li>
+                            <li data-en="Unit testing with JUnit">Pruebas unitarias con JUnit</li>
+                            <li data-en="Deeper backend architecture">Profundizar en arquitectura backend</li>
+                            <li data-en="Deploying Full Stack apps">Despliegue de aplicaciones Full Stack</li>
+                            <li data-en="Individual projects">Proyectos individuales</li>
+                            <li data-en="Better technical documentation">Mejor documentación técnica</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. HERRAMIENTAS -->
+        <!-- 5. HERRAMIENTAS Y LO QUE SÉ CONSTRUIR -->
         <section class="seccion" id="stack">
             <p class="kicker" data-en="my toolbox">mi caja de herramientas</p>
             <h2 class="titulo-seccion" data-en="What I work with">Con qué trabajo</h2>
-            <div class="row g-4">
-                <div class="col-md-6">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
                     <div class="papel panel revelar h-100">
                         <h3 class="panel__titulo">Frontend</h3>
                         <ul class="habilidades">
-                            <li>HTML</li>
-                            <li>CSS</li>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
                             <li>JavaScript</li>
                             <li>Bootstrap</li>
-                            <li>Figma</li>
                         </ul>
                     </div>
                 </div>
-                <div class="col-md-6">
+                <div class="col">
                     <div class="papel panel revelar h-100">
-                        <h3 class="panel__titulo" data-en="Backend and teamwork">Backend y trabajo en equipo</h3>
+                        <h3 class="panel__titulo">Backend</h3>
                         <ul class="habilidades">
                             <li>Java</li>
                             <li>Spring Boot</li>
-                            <li>MySQL</li>
-                            <li>MongoDB</li>
-                            <li data-en="Git and GitHub">Git y GitHub</li>
-                            <li>Scrum</li>
+                            <li data-en="REST APIs">APIs REST</li>
                         </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="papel panel revelar h-100">
+                        <h3 class="panel__titulo" data-en="Databases">Bases de datos</h3>
+                        <ul class="habilidades">
+                            <li>PostgreSQL</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="papel panel revelar h-100">
+                        <h3 class="panel__titulo" data-en="Tools">Herramientas</h3>
+                        <ul class="habilidades">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>Figma</li>
+                            <li>Trello</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="papel panel revelar h-100">
+                        <h3 class="panel__titulo" data-en="Methodologies">Metodologías</h3>
+                        <ul class="habilidades">
+                            <li>Scrum</li>
+                            <li data-en="Collaborative work">Trabajo colaborativo</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="titulo-seccion" data-en="What I know how to build">Lo que sé construir</h2>
+            <p class="texto-suave subtitulo" data-en="Each skill with the project where you can see it.">Cada capacidad con el proyecto donde puedes verla.</p>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+                <div class="col">
+                    <div class="evidencia-skill revelar h-100">
+                        <h3 data-en="REST API development">Desarrollo de APIs REST</h3>
+                        <p><a href="#caso">Parche Gol</a></p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="evidencia-skill revelar h-100">
+                        <h3 data-en="CRUD operations">Operaciones CRUD</h3>
+                        <p data-en="Backend of my projects">Backend de mis proyectos</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="evidencia-skill revelar h-100">
+                        <h3 data-en="Consuming external APIs">Consumo de APIs externas</h3>
+                        <p><a href="https://explora-colombia.vercel.app/" target="_blank" rel="noopener">Explora Colombia</a> <span data-en="and">y</span> <a href="https://mini-rick-morty-dex.vercel.app/" target="_blank" rel="noopener">Rick Morty Dex</a></p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="evidencia-skill revelar h-100">
+                        <h3 data-en="Database management">Gestión de bases de datos</h3>
+                        <p data-en="Projects with MySQL and PostgreSQL">PostgreSQL</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="evidencia-skill revelar h-100">
+                        <h3 data-en="Interface development">Desarrollo de interfaces</h3>
+                        <p><a href="https://sorannycuesta.github.io/colombia-en-un-plato/" target="_blank" rel="noopener">Colombia en un plato</a> <span data-en="and">y</span> <a href="https://barberia-psi-green.vercel.app/" target="_blank" rel="noopener">Estilo Urbano</a></p>
                     </div>
                 </div>
             </div>
@@ -326,15 +563,19 @@
                 <div class="col-lg-8">
                     <div class="papel panel revelar h-100">
                         <p class="sobre-mi__lead" data-en="I think first about <strong class='resalte'>who will use</strong> what I build.">Pienso primero en <strong class="resalte">quien usa</strong> lo que construyo.</p>
-                        <p data-en="I come from <strong class='resalte'>customer service</strong>, so I know what a real problem looks like. Coding hooked me because of the mix of <strong class='resalte'>logic</strong> and <strong class='resalte'>creativity</strong>: I started out of curiosity and today I turn ideas into something <strong class='resalte'>functional</strong>.">Vengo de la <strong class="resalte">atención al cliente</strong>, así que sé cómo se ve un problema real.
-                            Programar me enganchó por la mezcla de <strong class="resalte">lógica</strong> y
-                            <strong class="resalte">creatividad</strong>: empecé por curiosidad y hoy convierto ideas en
-                            algo <strong class="resalte">funcional</strong>.</p>
+                        <ul class="puntos">
+                            <li data-en="<strong>From serving people to writing software.</strong> I come from <strong class='resalte'>customer service</strong>, so I spot needs and problems early.">
+                                <strong>De atender personas a escribir software.</strong> Vengo de la <strong class="resalte">atención al cliente</strong>, y eso me ayuda a identificar necesidades y problemas desde el inicio.</li>
+                            <li data-en="<strong>Logic and creativity.</strong> That mix is what hooked me on code: finding solutions and turning ideas into something <strong class='resalte'>functional</strong>.">
+                                <strong>Lógica y creatividad.</strong> Esa mezcla fue la que me enganchó: encontrar soluciones y convertir ideas en algo <strong class="resalte">funcional</strong>.</li>
+                            <li data-en="<strong>Teamwork.</strong> I work with <strong class='resalte'>Scrum</strong> and I keep learning with every project.">
+                                <strong>Trabajo en equipo.</strong> Trabajo con <strong class="resalte">Scrum</strong> y sigo aprendiendo con cada proyecto.</li>
+                        </ul>
                         <ul class="habilidades">
-                            <li data-en="Clean code">Código limpio</li>
-                            <li data-en="Visual creativity">Creatividad visual</li>
-                            <li data-en="Customer service">Atención al cliente</li>
+                            <li data-en="Communication">Comunicación</li>
                             <li data-en="Teamwork">Trabajo en equipo</li>
+                            <li data-en="Problem solving">Resolución de problemas</li>
+                            <li data-en="Adaptability">Adaptabilidad</li>
                             <li data-en="Constant learning">Aprendizaje constante</li>
                         </ul>
                     </div>
@@ -358,7 +599,7 @@
         <section class="seccion" id="contacto">
             <div class="cierre revelar">
                 <h2 data-en="Want to chat or give me feedback?">¿Quieres conversar o darme feedback?</h2>
-                <p data-en="I’m learning and building in public. Write to me and I’ll reply soon.">Estoy aprendiendo y construyendo en público. Escríbeme y te respondo pronto.</p>
+                <p data-en="I’m open to new opportunities to grow professionally, contribute what I know and keep developing as a Full Stack Java programmer.">Estoy abierta a nuevas oportunidades para crecer profesionalmente, aportar mis conocimientos y seguir desarrollándome como programadora Full Stack Java.</p>
                 <div class="acciones">
                     <a class="boton boton--primario" href="mailto:sc.fullstack.dev@gmail.com" data-en="Send an email">Escribir por correo</a>
                     <a class="boton" href="https://www.linkedin.com/in/soranny-cuesta-java-developer/" target="_blank" rel="noopener">LinkedIn</a>

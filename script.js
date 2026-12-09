@@ -38,6 +38,42 @@ if (menuColapsable && window.bootstrap) {
   });
 }
 
+/* Caso técnico: oculto hasta que se pide con un enlace a #caso */
+const caso = document.querySelector("#caso");
+
+if (caso) {
+  const enlacesCaso = document.querySelectorAll('a[href="#caso"]');
+  const enlacePrincipal = document.querySelector('a[aria-controls="caso"]');
+
+  const mostrarCaso = (abierto) => {
+    caso.classList.toggle("abierto", abierto);
+    enlacePrincipal?.setAttribute("aria-expanded", String(abierto));
+  };
+
+  /* Se abre antes de que el navegador haga el salto, así el scroll llega bien */
+  enlacesCaso.forEach((enlace) => {
+    enlace.addEventListener("click", () => mostrarCaso(true));
+  });
+
+  caso.querySelectorAll("[data-cerrar-caso]").forEach((boton) => {
+    boton.addEventListener("click", () => {
+      mostrarCaso(false);
+      history.replaceState(null, "", location.pathname + location.search);
+      enlacePrincipal?.focus({ preventScroll: true });
+      document.querySelector("#proyectos").scrollIntoView();
+    });
+  });
+
+  /* Si alguien entra con un enlace directo (…/#caso), se muestra abierto */
+  const abrirSiHash = () => {
+    if (location.hash !== "#caso") return;
+    mostrarCaso(true);
+    caso.scrollIntoView();
+  };
+  window.addEventListener("hashchange", abrirSiHash);
+  abrirSiHash();
+}
+
 /* Aparición suave de los bloques al hacer scroll */
 const bloques = document.querySelectorAll(".revelar");
 
@@ -160,7 +196,8 @@ if (botonSubir) {
   window.addEventListener("scroll", alternarSubir, { passive: true });
   alternarSubir();
   botonSubir.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    const sinMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: sinMovimiento ? "auto" : "smooth" });
   });
 }
 
